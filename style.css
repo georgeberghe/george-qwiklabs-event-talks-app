@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+main {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.controls {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#categorySearch {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.schedule-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.schedule-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-item.talk .time,
+.schedule-item.break .time {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.schedule-item.talk h2 {
+    color: #0056b3;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.schedule-item.talk .speakers {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.schedule-item.talk .categories {
+    margin-bottom: 10px;
+}
+
+.schedule-item.talk .category-tag {
+    display: inline-block;
+    background-color: #e0e7ff;
+    color: #3f51b5;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    margin-right: 5px;
+    margin-bottom: 5px;
+}
+
+.schedule-item.talk .description {
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #444;
+}
+
+.schedule-item.break {
+    background-color: #d4edda; /* Light green for breaks */
+    color: #155724;
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 30px 20px;
+}
+
+.schedule-item.transition {
+    background-color: #e9ecef; /* Light gray for transitions */
+    color: #6c757d;
+    text-align: center;
+    font-style: italic;
+    padding: 10px 20px;
+    font-size: 0.9em;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    background-color: #333;
+    color: #fff;
+    font-size: 0.9em;
+}
+
+/* Responsive adjustments */
+@media (min-width: 600px) {
+    .schedule-container {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    }
+}
